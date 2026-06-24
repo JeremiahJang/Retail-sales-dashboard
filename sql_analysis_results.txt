@@ -1,0 +1,61 @@
+=== Revenue by category (all-time) ===
+     category  total_revenue  orders
+  Electronics     5632132.09   11370
+    Furniture     4488496.76    6281
+      Apparel      997871.62   10363
+Home & Garden      974969.95    6762
+    Groceries      625034.48   10434
+         Toys      457127.45    6790
+
+=== Revenue by quarter and year ===
+ year  quarter  total_revenue
+ 2022        1     1058853.51
+ 2022        2     1082478.38
+ 2022        3     1041438.15
+ 2022        4     1180406.04
+ 2023        1     1104389.17
+ 2023        2     1036183.24
+ 2023        3     1063929.60
+ 2023        4     1216390.55
+ 2024        1     1044418.17
+ 2024        2     1083245.59
+ 2024        3     1117098.62
+ 2024        4     1146801.33
+
+=== Q4 vs other quarters revenue lift ===
+ avg_q4_order  avg_other_order
+       269.95           247.78
+
+=== Top category by region ===
+   region      category  total_revenue
+  Midwest   Electronics     1378243.09
+  Midwest     Furniture     1073817.97
+  Midwest       Apparel      243921.10
+  Midwest Home & Garden      238267.38
+  Midwest     Groceries      158046.37
+  Midwest          Toys      112421.10
+Northeast   Electronics     1394902.53
+Northeast     Furniture     1090899.97
+Northeast       Apparel      243311.31
+Northeast Home & Garden      241443.56
+Northeast     Groceries      150756.26
+Northeast          Toys      116118.10
+    South   Electronics     1363172.58
+    South     Furniture     1119115.23
+    South       Apparel      243692.81
+    South Home & Garden      237468.95
+    South     Groceries      157373.23
+    South          Toys      112974.68
+  Unknown   Electronics      104333.15
+  Unknown     Furniture       94614.81
+  Unknown       Apparel       19780.97
+  Unknown Home & Garden       17726.53
+  Unknown     Groceries       12107.62
+  Unknown          Toys        7545.64
+     West   Electronics     1391480.74
+     West     Furniture     1110048.78
+     West       Apparel      247165.43
+     West Home & Garden      240063.53
+     West     Groceries      146751.00
+     West          Toys      108067.93
+

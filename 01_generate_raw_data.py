@@ -3,9 +3,6 @@ Generates a synthetic 3-year retail sales dataset with realistic messiness
 (duplicates, inconsistent category casing, missing values, date format issues)
 so the cleaning script has real problems to solve.
 
-NOTE: This data is synthetically generated for portfolio purposes — it mimics
-a real multi-year retail transactions dataset. Swap in your own real dataset
-(e.g. Kaggle's "Superstore" or "Retail Sales" datasets) if you have one.
 """
 import numpy as np
 import pandas as pd
